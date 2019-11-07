@@ -1,6 +1,5 @@
 目录
 ----
-##### 基本
 * [*function* Color(name)](#Color1)
 * [*function* Color(r, g, b, a)](#Color2)
 * [*function* GetWordCount(str, richedit)](#GetWordCount)
